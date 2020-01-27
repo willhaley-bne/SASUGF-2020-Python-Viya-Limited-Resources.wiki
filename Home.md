@@ -6,5 +6,5 @@ As a system developer, who is responsible for making sure our enterprise users h
 
 ### Table of Contents:
 * [So Much Data, So Little Data](https://github.com/willhaley-bne/SASUGF-2020-Python-Viya-Limited-Resources/wiki/1.-So-Much-Data,-So-Little-Data)
-* [Trying to have your cake and eating it too](https://github.com/willhaley-bne/SASUGF-2020-Python-Viya-Limited-Resources/wiki/2.-Trying-to-have-your-cake-and-eating-it-too)
-*[Getting Started](#)
+* [Trying to have your cake and eating it too](https://github.com/willhaley-bne/SASUGF-2020-Python-Viya-Limited-Resources/wiki/2.-Trying-to-have-your-cake-and-eating-it-too)  
+* [Getting Started](#)
